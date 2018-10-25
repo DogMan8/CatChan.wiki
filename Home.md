@@ -24,4 +24,4 @@ This script will work with 4chan-X, dollchan, or DesuDesuTalk. But I haven't tes
 
 ### Contact
 You can contact with me in following threads for development.<br>
-[meguca.org/g](https://meguca.org/g/1802324)<br>
+[meguca.org/g](https://meguca.org/g/5049026)<br>
